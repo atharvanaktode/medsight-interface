@@ -26,3 +26,8 @@ dist-ssr
 # Environment
 .env
 .env.local
+backend/.env
+*.pid
+*.log
+backend.log
+frontend.log

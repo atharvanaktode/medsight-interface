@@ -1,7 +1,7 @@
 /**
  * Backend API base URL. Frontend only talks to the backend; keys stay server-side.
  */
-const API_BASE = "http://localhost:3001";
+const API_BASE = "http://34.213.225.37:3001";
 
 // Analysis mode types
 export type AnalysisMode = 'clinical' | 'research';
